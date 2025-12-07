@@ -1,0 +1,17 @@
+---
+title: "UK House Prices"
+---
+
+# UK House Prices
+
+This chapter documents the UK House Prices project: dataset, processing, visualisations, and conclusions.
+
+## Summary
+
+Short project summary goes here.
+
+## Example plot
+
+```{r}
+plot(cars)
+```

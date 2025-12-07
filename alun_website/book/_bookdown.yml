@@ -1,0 +1,10 @@
+book_filename: "projects-book"
+output_dir: "docs/book"
+rmd_files: ["index.Rmd", "uk-house-prices.Rmd", "rugby-analytics.Rmd"]
+language: "en"
+new_session: no
+book_filename: "projects-book"
+output_dir: "book/_book"
+rmd_files: ["index.Rmd"]
+language: "en"
+new_session: no

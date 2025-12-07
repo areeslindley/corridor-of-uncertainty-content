@@ -1,0 +1,42 @@
+---
+title: "Projects Showcase"
+author: "Alun Rees"
+site: bookdown::bookdown_site
+documentclass: book
+date: "`r Sys.Date()`"
+---
+
+# Projects Overview
+
+Welcome to a collection of project write-ups. Each project includes background, methods, and results.
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Book structure:
+
+- [UK House Prices](uk-house-prices.html)
+- [Rugby Analytics](rugby-analytics.html)
+---
+title: "Projects Showcase"
+author: "Alun Rees"
+site: bookdown::bookdown_site
+documentclass: book
+date: "`r Sys.Date()`"
+---
+
+# Introduction
+
+Welcome to a demo Bookdown project for showcasing project write-ups.
+
+This minimal scaffold is intended to be a starting point — add more `.Rmd` files to `book/` and list them in `_bookdown.yml`.
+
+## Example analysis
+
+Below is a small example R chunk. Replace with your project code and narrative.
+
+```{r}
+summary(cars)
+plot(cars)
+```

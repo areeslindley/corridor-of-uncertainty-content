@@ -1,0 +1,17 @@
+---
+title: "Rugby Analytics"
+---
+
+# Rugby Analytics
+
+This chapter documents the Rugby Analytics project including data fetching, modeling, and evaluation.
+
+## Summary
+
+Short project summary goes here.
+
+## Example table
+
+```{r}
+head(mtcars)
+```
